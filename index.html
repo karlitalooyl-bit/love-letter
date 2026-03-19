@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Love Letter</title>
+
+<!-- Fuente bonita -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Dancing+Script&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background-color: #f5e9e9;
+    color: #333;
+    text-align: center;
+}
+
+/* Encabezado */
+.header {
+    background-color: #b76e79;
+    padding: 50px;
+    color: white;
+}
+
+.header h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.header p {
+    font-family: 'Dancing Script', cursive;
+    font-size: 25px;
+}
+
+/* Carta */
+.card {
+    background-color: #fff;
+    margin: 40px auto;
+    padding: 30px;
+    width: 70%;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Imagen */
+.flower {
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* Texto */
+.text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+/* Botón */
+button {
+    background-color: #b76e79;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #944e5a;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Música -->
+<audio id="music" loop>
+    <source src="tu-cancion.mp3" type="audio/mpeg">
+</audio>
+
+<div class="header">
+    <h1>Love Letter</h1>
+    <p>December</p>
+</div>
+
+<div class="card">
+    <img class="flower" src="https://i.imgur.com/9z3sK0E.png">
+
+    <div class="text">
+        This December, I just want to tell you how precious you are to me.
+        Thank you for always being there, making my days brighter.
+        You are not just a friend, you are a beautiful gift.
+    </div>
+
+    <br>
+    <button onclick="document.getElementById('music').play()">
+        🎶 Reproducir música
+    </button>
+</div>
+
+</body>
+</html>
